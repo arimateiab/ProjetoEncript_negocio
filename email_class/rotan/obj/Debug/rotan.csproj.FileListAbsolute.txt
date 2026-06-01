@@ -1,0 +1,5 @@
+D:\Desktop\email_class\rotan\bin\Debug\rotan.dll
+D:\Desktop\email_class\rotan\bin\Debug\rotan.pdb
+D:\Desktop\email_class\rotan\obj\Debug\rotan.csprojResolveAssemblyReference.cache
+D:\Desktop\email_class\rotan\obj\Debug\rotan.dll
+D:\Desktop\email_class\rotan\obj\Debug\rotan.pdb

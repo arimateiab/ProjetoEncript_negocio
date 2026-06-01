@@ -1,0 +1,12 @@
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptString\Decript.Email\bin\Release\Decript.Email.dll
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptString\Decript.Email\bin\Release\Decript.Email.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptString\Decript.Email\obj\Release\Decript.Email.csproj.CoreCompileInputs.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptString\Decript.Email\obj\Release\Decript.Email.dll
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptString\Decript.Email\obj\Release\Decript.Email.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptString\Decript.Email\obj\Release\Decript.Email.csprojAssemblyReference.cache
+H:\DOCUMENTOS\ProjetoEncript_negocio\DecriptString\Decript.Email\bin\Release\Decript.Email.dll
+H:\DOCUMENTOS\ProjetoEncript_negocio\DecriptString\Decript.Email\bin\Release\Decript.Email.pdb
+H:\DOCUMENTOS\ProjetoEncript_negocio\DecriptString\Decript.Email\obj\Release\Decript.Email.csprojAssemblyReference.cache
+H:\DOCUMENTOS\ProjetoEncript_negocio\DecriptString\Decript.Email\obj\Release\Decript.Email.csproj.CoreCompileInputs.cache
+H:\DOCUMENTOS\ProjetoEncript_negocio\DecriptString\Decript.Email\obj\Release\Decript.Email.dll
+H:\DOCUMENTOS\ProjetoEncript_negocio\DecriptString\Decript.Email\obj\Release\Decript.Email.pdb

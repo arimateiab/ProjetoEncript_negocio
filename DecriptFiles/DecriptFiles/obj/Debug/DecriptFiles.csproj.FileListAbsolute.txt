@@ -1,0 +1,29 @@
+c:\users\arimateia\documents\visual studio 2017\Projects\DecriptFiles\DecriptFiles\bin\Debug\DecriptFiles.exe.config
+c:\users\arimateia\documents\visual studio 2017\Projects\DecriptFiles\DecriptFiles\bin\Debug\DecriptFiles.exe
+c:\users\arimateia\documents\visual studio 2017\Projects\DecriptFiles\DecriptFiles\bin\Debug\DecriptFiles.pdb
+c:\users\arimateia\documents\visual studio 2017\Projects\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.csprojResolveAssemblyReference.cache
+c:\users\arimateia\documents\visual studio 2017\Projects\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.frmManipulando.resources
+c:\users\arimateia\documents\visual studio 2017\Projects\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.Properties.Resources.resources
+c:\users\arimateia\documents\visual studio 2017\Projects\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.csproj.GenerateResource.Cache
+c:\users\arimateia\documents\visual studio 2017\Projects\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.exe
+c:\users\arimateia\documents\visual studio 2017\Projects\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.pdb
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\bin\Debug\DecriptFiles.exe.config
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\bin\Debug\DecriptFiles.exe
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\bin\Debug\DecriptFiles.pdb
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.csprojResolveAssemblyReference.cache
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.frmManipulando.resources
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.Properties.Resources.resources
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.csproj.GenerateResource.Cache
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.csproj.CoreCompileInputs.cache
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.exe
+I:\BACKUP-PROJETOS-C#\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\bin\Debug\DecriptFiles.exe.config
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\bin\Debug\DecriptFiles.exe
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\bin\Debug\DecriptFiles.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.csprojResolveAssemblyReference.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.frmManipulando.resources
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.Properties.Resources.resources
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.csproj.GenerateResource.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.csproj.CoreCompileInputs.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.exe
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptFiles\DecriptFiles\obj\Debug\DecriptFiles.pdb

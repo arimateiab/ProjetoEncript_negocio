@@ -1,0 +1,5 @@
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\bin\Debug\SendMail.dll
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\bin\Debug\SendMail.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\obj\Debug\SendMail.csproj.CoreCompileInputs.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\obj\Debug\SendMail.dll
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\obj\Debug\SendMail.pdb

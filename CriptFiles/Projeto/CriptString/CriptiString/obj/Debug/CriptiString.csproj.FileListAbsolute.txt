@@ -1,0 +1,18 @@
+I:\BACKUP-PROJETOS-C#\CriptFiles\Projeto\CriptString\CriptiString\bin\Debug\CriptiString.dll
+I:\BACKUP-PROJETOS-C#\CriptFiles\Projeto\CriptString\CriptiString\bin\Debug\CriptiString.pdb
+I:\BACKUP-PROJETOS-C#\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.csprojResolveAssemblyReference.cache
+I:\BACKUP-PROJETOS-C#\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.csproj.CoreCompileInputs.cache
+I:\BACKUP-PROJETOS-C#\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.dll
+I:\BACKUP-PROJETOS-C#\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.pdb
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\CriptiString\bin\Debug\CriptiString.dll
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\CriptiString\bin\Debug\CriptiString.pdb
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.csprojResolveAssemblyReference.cache
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.csproj.CoreCompileInputs.cache
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.dll
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\CriptiString\bin\Debug\CriptiString.dll
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\CriptiString\bin\Debug\CriptiString.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.csprojResolveAssemblyReference.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.csproj.CoreCompileInputs.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.dll
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\CriptiString\obj\Debug\CriptiString.pdb

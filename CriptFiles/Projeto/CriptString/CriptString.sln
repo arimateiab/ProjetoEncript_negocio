@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27130.2010
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CriptiString", "CriptiString\CriptiString.csproj", "{D3E1116D-3C63-4254-B5A3-2B71D99823F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrmCript", "FrmCript\FrmCript.csproj", "{ECD20550-E322-4B53-B23B-89FA46C6275C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3E1116D-3C63-4254-B5A3-2B71D99823F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3E1116D-3C63-4254-B5A3-2B71D99823F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3E1116D-3C63-4254-B5A3-2B71D99823F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3E1116D-3C63-4254-B5A3-2B71D99823F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECD20550-E322-4B53-B23B-89FA46C6275C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECD20550-E322-4B53-B23B-89FA46C6275C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECD20550-E322-4B53-B23B-89FA46C6275C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECD20550-E322-4B53-B23B-89FA46C6275C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {940D8B82-B0B9-43FF-86F2-D4586E5130FE}
+	EndGlobalSection
+EndGlobal

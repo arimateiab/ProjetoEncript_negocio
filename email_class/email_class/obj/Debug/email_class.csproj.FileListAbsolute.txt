@@ -1,0 +1,11 @@
+c:\Projects\email_class\email_class\bin\Debug\email_class.exe.config
+c:\Projects\email_class\email_class\bin\Debug\email_class.exe
+c:\Projects\email_class\email_class\bin\Debug\email_class.pdb
+c:\Projects\email_class\email_class\bin\Debug\E-mail_Dados.dll
+c:\Projects\email_class\email_class\bin\Debug\E-mail_Dados.pdb
+c:\Projects\email_class\email_class\obj\Debug\email_class.csprojResolveAssemblyReference.cache
+c:\Projects\email_class\email_class\obj\Debug\email_class.Form1.resources
+c:\Projects\email_class\email_class\obj\Debug\email_class.Properties.Resources.resources
+c:\Projects\email_class\email_class\obj\Debug\email_class.csproj.GenerateResource.Cache
+c:\Projects\email_class\email_class\obj\Debug\email_class.exe
+c:\Projects\email_class\email_class\obj\Debug\email_class.pdb

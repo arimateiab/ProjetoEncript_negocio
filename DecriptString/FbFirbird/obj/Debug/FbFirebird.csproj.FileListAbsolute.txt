@@ -1,0 +1,2 @@
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptString\FbFirbird\obj\Debug\FbFirebird.csprojResolveAssemblyReference.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\DecriptString\FbFirbird\obj\Debug\FbFirebird.csproj.CoreCompileInputs.cache

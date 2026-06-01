@@ -1,0 +1,26 @@
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\FrmCript.exe.config
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\FrmCript.exe
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\FrmCript.pdb
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\CriptiString.dll
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\CriptiString.pdb
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.csprojResolveAssemblyReference.cache
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.Form1.resources
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.Properties.Resources.resources
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.csproj.GenerateResource.cache
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.csproj.CoreCompileInputs.cache
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.csproj.CopyComplete
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.exe
+C:\Users\tetei\Documents\Visual Studio 2017\Projects\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\FrmCript.exe.config
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\FrmCript.exe
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\FrmCript.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\CriptiString.dll
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\bin\Debug\CriptiString.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.csprojResolveAssemblyReference.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.Form1.resources
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.Properties.Resources.resources
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.csproj.GenerateResource.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.csproj.CoreCompileInputs.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.csproj.CopyComplete
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.exe
+C:\Users\tetei\Documents\ProjetoEncript_negocio\CriptFiles\Projeto\CriptString\FrmCript\obj\Debug\FrmCript.pdb

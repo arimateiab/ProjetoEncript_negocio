@@ -1,0 +1,4 @@
+c:\Projects\email_class\ClassLibrary1\bin\Debug\E-mail_Dados.dll
+c:\Projects\email_class\ClassLibrary1\bin\Debug\E-mail_Dados.pdb
+c:\Projects\email_class\ClassLibrary1\obj\Debug\E-mail_Dados.dll
+c:\Projects\email_class\ClassLibrary1\obj\Debug\E-mail_Dados.pdb

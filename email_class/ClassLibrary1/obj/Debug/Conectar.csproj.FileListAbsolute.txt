@@ -1,0 +1,16 @@
+c:\Projects\email_class\ClassLibrary1\bin\Debug\E-mail_Dados.dll
+c:\Projects\email_class\ClassLibrary1\bin\Debug\E-mail_Dados.pdb
+c:\Projects\email_class\ClassLibrary1\obj\Debug\E-mail_Dados.dll
+c:\Projects\email_class\ClassLibrary1\obj\Debug\E-mail_Dados.pdb
+c:\Projects\email_class\ClassLibrary1\obj\Debug\Conectar.csprojResolveAssemblyReference.cache
+D:\Desktop\email_class\ClassLibrary1\bin\Debug\E-mail_Dados.dll
+D:\Desktop\email_class\ClassLibrary1\bin\Debug\E-mail_Dados.pdb
+D:\Desktop\email_class\ClassLibrary1\obj\Debug\E-mail_Dados.dll
+D:\Desktop\email_class\ClassLibrary1\obj\Debug\E-mail_Dados.pdb
+D:\Desktop\email_class\ClassLibrary1\obj\Debug\Conectar.csprojResolveAssemblyReference.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\bin\Debug\Conectar.dll
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\bin\Debug\Conectar.pdb
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\obj\Debug\Conectar.csprojResolveAssemblyReference.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\obj\Debug\Conectar.csproj.CoreCompileInputs.cache
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\obj\Debug\Conectar.dll
+C:\Users\tetei\Documents\ProjetoEncript_negocio\email_class\ClassLibrary1\obj\Debug\Conectar.pdb
